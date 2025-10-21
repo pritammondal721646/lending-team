@@ -1,0 +1,295 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+:root {
+  --btn-color1: #d00000;
+  --btn-color2: #001f51;
+  --blue-color: #001f51;
+  --red-color: #d00000;
+  --black-color: #000000;
+  --white-color: #ffffff;
+  --lightgrey-color: #b8b8b8;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+h1,
+h2,
+h3,
+.h3-title {
+  font-family: "Inter", sans-serif;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 100px;
+  font-weight: 700;
+}
+h2 {
+  font-size: 50px;
+  font-weight: 700;
+}
+h3 {
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.37;
+}
+.cmn-btn {
+  display: inline-block;
+  background: var(--btn-color2);
+  color: var(--white-color);
+  padding: 18px 30px;
+  text-transform: capitalize;
+  font-weight: 400;
+  border-radius: 7px;
+  transition: all 0.3s ease;
+}
+.cmn-btn:hover {
+  background: #1c488e;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+.col40 {
+  flex: 0 0 40%;
+  width: 40%;
+  padding: 15px;
+}
+.col33{
+    flex:0 0 33.33%;
+    width: 33.33%;
+    padding: 15px;
+
+}
+.col50 {
+  flex: 0 0 50%;
+  width: 50%;
+  padding: 15px;
+}
+.col60 {
+  flex: 0 0 60%;
+  width: 60%;
+  padding: 15px;
+}
+.col100 {
+  flex: 0 0 100%;
+  width: 100%;
+  padding: 15px;
+}
+
+.navcontainer,
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* header css */
+
+header {
+  padding: 20px 0;
+}
+.navbox {
+  display: flex;
+  align-items: center;
+}
+.navbar {
+  display: flex;
+}
+.brand {
+  flex-grow: 1;
+}
+.navbar li {
+  margin-right: 35px;
+  text-transform: capitalize;
+  color: var(--blue-color);
+  transition: all 0.3s ease;
+}
+.navbar li:hover {
+  color: var(--red-color);
+}
+/* banner css */
+.banner {
+  min-height: 590px;
+  background: url(images/banner.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 56px 0;
+}
+.banner .container .row .col60 .bannercontent {
+  padding: 0 31px;
+}
+.banner .container .row {
+  align-items: center;
+  margin: 0 -31px;
+}
+.banner .container .col60 .bannercontent p {
+  margin-bottom: 35px;
+  color: var(--blue-color);
+}
+.banner .container .col60 .bannercontent h1 {
+  font-family: "Inter", sans-serif;
+  color: var(--blue-color);
+  margin-bottom: 35px;
+}
+.banner .container .col60 .bannercontent span {
+  color: var(--red-color);
+  
+}
+h1>span , h2>span, h3>span .h3-title>span{
+     font-style: italic;
+}
+.banner .container .row .col60 .bannercontent .cmn-btn {
+  background: var(--btn-color1);
+}
+.banner .container .row .col60 .bannercontent .cmn-btn:hover {
+  background: #680707a9;
+}
+
+.banner .container .col40 .registration form {
+  padding: 30px 39px 40px 19px;
+  border: 2px solid lightgrey;
+  border-radius: 20px;
+  background: var(--white-color);
+}
+.banner .container .col40 .registration form .h3-title {
+  text-align: center;
+  margin-bottom: 47px;
+}
+.banner .container .row .col40 form input,
+.banner .container .row .col40 form textarea {
+  padding: 14px 15px;
+  border-radius: 5px;
+  outline: none;
+  border: 2px solid var(--lightgrey-color);
+  margin-bottom: 20px;
+}
+.banner .container .row .col40 form input[type="email"],
+.banner .container .row .col40 form textarea {
+  width: 100%;
+}
+
+.banner .container .row .col40 form input::placeholder {
+  color: var(--shade);
+  text-transform: capitalize;
+}
+
+.banner .container .row .col40 form textarea {
+  height: 106px;
+}
+.banner .container .row .col40 form input[type="submit"] {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: var(--btn-color1);
+}
+.banner .container .row .col40 form input[type="submit"]:hover {
+  background: #680707a9;
+}
+/* about css */
+.about{
+    padding: 100px 0;
+}
+.about .container .row{
+    align-items: center;
+}
+.about .container .row .col50 h2{
+    margin-bottom:35px;
+    color: var(--blue-color);
+}
+.about .container .row .col50 p{
+    color: var(--black-color);
+    margin-bottom: 35px;
+}
+.about .container .row .col50 h2 span{
+    color: var(--red-color);
+}
+/* product css */
+.productloan{
+    padding: 100px 0;
+    background-color:#F3F3F3;
+}
+.productloan .container .row .col100{
+    text-align: center;
+}
+.productloan .container .row .col100 h2,.product .container .row .col100 p{
+
+     margin-bottom: 37px;
+     
+}
+.productloan .container .row .col100 h2{
+    color: var(--blue-color);
+}
+.productloan .container .row .col100 h2 span{
+    color: var(--red-color);
+}
+.productloan .container .row .col100 p{
+    max-width: 75%;
+    margin: 0 auto;
+    color: var(--blue-color);
+    
+}
+.productloan .container .row .col33 figure{
+    padding: 15px;
+    border-radius: 20px;
+}
+.productloan .container .row .col33 figure > img{
+    border-radius:15px ;
+    margin-bottom: 22px;
+}
+.productloan .container .row .col33 figure figcaption{
+    margin-bottom: 40px;
+}
+.productloan .container .row .col33 h3 {
+     color: var(--blue-color);
+}
+.productloan .container .row > a{
+    margin: 0 auto;
+     margin-top: 30px;
+}
+/* footer css */
+.footer{
+    padding:55px 0;
+    background:linear-gradient(to right, #001f51e5), url(images/footer\ background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.footer .row .col100 {
+    text-align: center;
+}
+.footer .row .col100 > a{
+    margin-bottom: 60px;
+}
+.footer .row .col100 .copywrite {
+    color: var(--white-color);
+}
